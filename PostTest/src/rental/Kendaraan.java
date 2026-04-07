@@ -14,7 +14,7 @@ public class Kendaraan {
     }
     public void displayInfo() {
         System.out.println("No Plat Polisi: " + nomorPolisi);
-        System.out.println("Merk: " + merk);
+        System.out.println("Merek: " + merk);
         System.out.println("Tahun: " + tahunProduksi);
         System.out.println("Harga Dasar: " + hargaSewaDasar);
     }
